@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Moviles-Juego</string>
+    <string name="Vista1_tv1">DATOS</string>
+    <string name="Vista1_tv2">Nombre</string>
+    <string name="Vista1_tv3">Télefono</string>
+    <string name="Vista1_input1">Digite nombre</string>
+    <string name="Vista1_input2">Digite Teléfono</string>
+    <string name="Vista1_btn1">Cargar</string>
+    <string name="Vista1_btn2">Enviar</string>
+    <string name="Vista1_btn3">Adivinar</string>
+    <string name="Vista1_tv4">Nombre:</string>
+    <string name="Vista1_tv5">Teléfono</string>
+
+    <string name="Vista2_tv1">Desarrollador</string>
+    <string name="Vista2_btn1">Retornar</string>
+
+    <string name="Vista3_tv1">JUEGO ADIVINAR</string>
+    <string name="Vista3_tv2">Número</string>
+    <string name="Vista3_input1">Digite un número</string>
+    <string name="Vista3_btn1">ANALIZAR</string>
+    <string name="Vista3_btn2">RETORNAR</string>
+</resources>
